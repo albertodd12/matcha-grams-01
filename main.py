@@ -4,7 +4,8 @@
 Balanced cafe ratio in grams: 4 g ceremonial matcha whisked with
 40 g water (1:10, at 75 C so it never turns bitter), layered over
 180 g cold milk sweetened with 10 g honey and 140 g ice. Short,
-exact, and followable at home with a scale and a whisk.
+exact, and followable at home with a scale and a whisk; the
+spoon-layered pour keeps the green band clean until stirring.
 """
 
 import os

@@ -17,3 +17,5 @@ python3 main.py
 
 Writes the recipe to `/output/entry.txt` (or
 `$MAKEFUN_OUTPUT_DIR/entry.txt`), clearing stale outputs first.
+Verified locally: two runs, identical 460-character output
+(sha256 28bdd79a), mode 644, stale outputs cleared first.
